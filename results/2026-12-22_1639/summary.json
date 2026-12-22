@@ -1,0 +1,68 @@
+{
+  "status": "max_premium",
+  "params": {
+    "capital": 250000.0,
+    "objective": "max_premium",
+    "target": null
+  },
+  "profile": {
+    "name": "low",
+    "max_delta": 0.2,
+    "max_avg_delta": 0.16,
+    "min_dte": 14,
+    "max_dte": 45,
+    "max_weight_ticker": 0.2,
+    "max_weight_sector": 0.35,
+    "cash_buffer": 0.1,
+    "stress_shock": 0.2,
+    "max_stress_loss": 0.08,
+    "gap_shock": 0.25,
+    "max_gap_loss": 0.025,
+    "min_cushion": 0.05,
+    "min_tickers": 5,
+    "max_spread_pct": 0.12,
+    "min_open_interest": 300,
+    "avoid_earnings": true
+  },
+  "summary": {
+    "profile": "low",
+    "capital": 250000.0,
+    "contracts": 16,
+    "lines": 8,
+    "tickers": 8,
+    "capital_required": 221700.0,
+    "cash_free": 28300.0,
+    "utilization": 0.8868,
+    "premium_collected": 1725.6,
+    "ann_premium": 26243.5,
+    "ann_yield_on_capital": 0.104974,
+    "ann_yield_on_collateral": 0.11837392873252142,
+    "avg_delta": 0.14652314785880002,
+    "avg_dte": 24.0,
+    "avg_cushion": 0.08095507158115757,
+    "stress_loss": 18966.83094722902,
+    "stress_loss_pct": 0.07586732378891609,
+    "worst_gap_loss_pct": 0.024878597436523438,
+    "max_sector_weight": 0.254,
+    "expected_edge_ann": -0.04258199478036447
+  },
+  "monte_carlo": {
+    "sims": 20000,
+    "expected_pnl": -387.56101967398666,
+    "p_loss": 0.3755,
+    "p_any_assignment": 0.7136,
+    "expected_assigned": 2.306,
+    "VaR95": 6478.152139526875,
+    "CVaR95": 10383.856077534221,
+    "VaR99": 12825.422950325794,
+    "CVaR99": 17032.220965366898,
+    "worst": 68051.677608492
+  },
+  "warnings": [],
+  "meta": {
+    "sources": "yfinance",
+    "fetched_at": "2026-12-22T16:38-05:00",
+    "n_contracts": 3931,
+    "n_eligible": 121
+  }
+}
